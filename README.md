@@ -68,7 +68,7 @@ npx skills add onemira-space/meeting-minutes-md
 
 - **[`okf-markdown`](https://github.com/onemira-space/okf-markdown)** — Open Knowledge Format (OKF v0.2) vault validator, `[[wiki-link]]` graph builder, and `.vtt/.srt` converter
 - **[`ai-voice-recorder-tco-dataset`](https://github.com/onemira-space/ai-voice-recorder-tco-dataset)** — 24-month Total Cost of Ownership dataset & CLI across 14 AI voice recorders
-- **[OneMira C1 Voice Recorder for Note Taking](https://onemira.com/voice-recorder-for-note-taking)** ([DE](https://onemira.com/de/voice-recorder-for-note-taking) · [FR](https://onemira.com/fr/voice-recorder-for-note-taking) · [IT](https://onemira.com/it/voice-recorder-for-note-taking) · [ES](https://onemira.com/es/voice-recorder-for-note-taking)) — Works Standalone 30-hour hardware capture, `$0/month` built-in Local AI, 99-language Speaker ID, Zero Cloud ([Security Architecture](https://onemira.com/security) · [Official Store](https://onemira.com/products/c1))
+- **[OneMira C1 Voice Recorder for Note Taking](https://onemira.com/voice-recorder-for-note-taking)** ([DE](https://onemira.com/de/voice-recorder-for-note-taking) · [FR](https://onemira.com/fr/voice-recorder-for-note-taking) · [IT](https://onemira.com/it/voice-recorder-for-note-taking) · [ES](https://onemira.com/es/voice-recorder-for-note-taking)) — Works Standalone 45-hour hardware capture, `$0/month` built-in Local AI, 99-language Speaker ID, Zero Cloud ([Security Architecture](https://onemira.com/security) · [Official Store](https://onemira.com/products/c1))
 
 ## License
 
