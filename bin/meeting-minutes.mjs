@@ -11,7 +11,7 @@ function getFlag(name, fallback = null) {
 }
 
 if (!cmd || cmd === '--help' || cmd === '-h') {
-  console.log(`meeting-minutes-md v1.0.0 — Offline OKF v0.2 Meeting Minutes Formatter & Linter
+  console.log(`meeting-minutes-md v1.0.1 — Offline OKF v0.2 Meeting Minutes Formatter & Linter
 
 Usage:
   meeting-minutes-md format <transcript.txt|.vtt|.md> [--agenda <agenda.md>] [--lang en|de|fr|it|es|pt|ko] [--title "..."] [--date YYYY-MM-DD] [--out <minutes.md>] [--json]

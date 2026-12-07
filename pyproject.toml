@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "meeting-minutes-md"
-version = "1.0.0"
+version = "1.0.1"
 description = "Zero-dependency offline OKF v0.2 Markdown meeting minutes formatter, pre-meeting agenda reconciler, and action-item linter."
 readme = "README.md"
 license = {text = "MIT"}

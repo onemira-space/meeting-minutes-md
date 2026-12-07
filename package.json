@@ -1,6 +1,6 @@
 {
   "name": "meeting-minutes-md",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency offline CLI & library to format speaker-labeled transcripts and pre-distributed agendas into editable Open Knowledge Format (OKF v0.2) Markdown meeting minutes in 7 languages (EN/DE/FR/IT/ES/PT/KO), plus action-item owner linting.",
   "type": "module",
   "main": "./src/index.mjs",
